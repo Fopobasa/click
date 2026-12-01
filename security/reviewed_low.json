@@ -1,0 +1,224 @@
+[
+  {
+    "file": "src/click/_compat.py",
+    "line": 74,
+    "rule": "B110",
+    "context_sha256": "eb610e6e8b8ff01af7f8f45b8a461b396dace609b7fd9d81e9f15fce10249f9d"
+  },
+  {
+    "file": "src/click/_compat.py",
+    "line": 167,
+    "rule": "B110",
+    "context_sha256": "3442ced9715da8ac8a60020911ea95b1b1ae67b1a3d48f35dfbd3de4330065c4"
+  },
+  {
+    "file": "src/click/_compat.py",
+    "line": 429,
+    "rule": "B311",
+    "context_sha256": "3d541961d2edcce92096016caf5a734bed4dc0eacd5b92cc8ad7ffd9866def8b"
+  },
+  {
+    "file": "src/click/_compat.py",
+    "line": 556,
+    "rule": "B110",
+    "context_sha256": "0cab21d2db03c035dd8971b2636763571d440b630d755574e32cf3afecdfdfa6"
+  },
+  {
+    "file": "src/click/_compat.py",
+    "line": 604,
+    "rule": "B110",
+    "context_sha256": "193f758612b7a81279f0160eb18195a5f29b9a8e26f59fd63db5ed910e1c4d0c"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 513,
+    "rule": "B404",
+    "context_sha256": "3e64b2fdedb617526e1d748b20e4c6bac9c805bb758799a5fb786f95a7b0e1da"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 533,
+    "rule": "B603",
+    "context_sha256": "7139c8f71e233b24cfdce50e56c0a27acd2db9d29c0e19e585e193ce813a7a71"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 600,
+    "rule": "B404",
+    "context_sha256": "aff31be08f0bd162035cf6250eb288a71f68b10ca8d90c302631fdabde63c3cf"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 631,
+    "rule": "B603",
+    "context_sha256": "fe8518c28e24c965e89c82aa1197dc93837141dbbe281516e06950845797a26c"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 689,
+    "rule": "B404",
+    "context_sha256": "31a303069ad9592aba3777440d970e109cf040cf96401b78bb75077fb27f218e"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 702,
+    "rule": "B603",
+    "context_sha256": "5e5a55cb7ba48a7d5f5561cc7a7c1ef78e8f445245cb3df4f2b0adb80a5c4e5c"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 773,
+    "rule": "B404",
+    "context_sha256": "e995b4f498aa4b86b8a38863e68cd09cf56db65b229452c071508c85bde295c9"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 792,
+    "rule": "B603",
+    "context_sha256": "7b11f205ce89ba30c75b665c14c42a0820403924e090484f88503554a42108e7"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 800,
+    "rule": "B603",
+    "context_sha256": "1de6397a7be9c5b119cc0893fd975fbbb02c290f53455c255ae07a86c0284fcd"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 805,
+    "rule": "B606",
+    "context_sha256": "1d1f4364a6df40d494ce43dc94ca97b8ebd46100c8075636dc5a8636625547a1"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 819,
+    "rule": "B603",
+    "context_sha256": "49562753e5290cdec932375f06e1593ba51496abe9e01960789ec8b9e6ebeb75"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 829,
+    "rule": "B607",
+    "context_sha256": "53ef9d0b377d03202e9a2bb2e19ed8912132755e13080eb65234441585ae3561"
+  },
+  {
+    "file": "src/click/_termui_impl.py",
+    "line": 829,
+    "rule": "B603",
+    "context_sha256": "53ef9d0b377d03202e9a2bb2e19ed8912132755e13080eb65234441585ae3561"
+  },
+  {
+    "file": "src/click/_winconsole.py",
+    "line": 35,
+    "rule": "B101",
+    "context_sha256": "2b354ec1279908a212ce2e35bcc2f39726ff164406d2ae5ec2ca57d35740033c"
+  },
+  {
+    "file": "src/click/_winconsole.py",
+    "line": 209,
+    "rule": "B110",
+    "context_sha256": "19457c9d30390a56f88ff4f0b1203d46b05c5d2af09e3348e3c3f08561111c16"
+  },
+  {
+    "file": "src/click/core.py",
+    "line": 795,
+    "rule": "B101",
+    "context_sha256": "d882f9f66f156fd545a1c6d920042b694258f806fa5d652ed3baaecb07ac0767"
+  },
+  {
+    "file": "src/click/core.py",
+    "line": 1759,
+    "rule": "B101",
+    "context_sha256": "c73cd741b7b75c4c34406eb2e007ea2f88620187be1c36078534245e162b535b"
+  },
+  {
+    "file": "src/click/core.py",
+    "line": 1808,
+    "rule": "B101",
+    "context_sha256": "4b0c1dcadcee5de514d314d8d4f7724757ed86765f36cb1be23642e7a59058a6"
+  },
+  {
+    "file": "src/click/core.py",
+    "line": 1965,
+    "rule": "B101",
+    "context_sha256": "5879bd67a7e44f1ceefcea990d173b88c950cffc6b73a0bc0633629ab47098cd"
+  },
+  {
+    "file": "src/click/core.py",
+    "line": 1987,
+    "rule": "B101",
+    "context_sha256": "6edeb05ad1844a2cd36b0fa541a5bb37eb2f5f4988c668d0def96abd3f2e8366"
+  },
+  {
+    "file": "src/click/core.py",
+    "line": 3341,
+    "rule": "B101",
+    "context_sha256": "78ba4bd496578bd6510d6c5bc2b2b2f51e5826aaa05ee9fef584697d7f2a34e2"
+  },
+  {
+    "file": "src/click/decorators.py",
+    "line": 211,
+    "rule": "B101",
+    "context_sha256": "975cf5f66981ac8eb538b97c827c8509e15bdca13961061aac82393005b0a382"
+  },
+  {
+    "file": "src/click/decorators.py",
+    "line": 212,
+    "rule": "B101",
+    "context_sha256": "b5bac7e5ba942172d7206a2f8c7e89a51383b99cd84023cb1e1836653183cc19"
+  },
+  {
+    "file": "src/click/decorators.py",
+    "line": 236,
+    "rule": "B101",
+    "context_sha256": "9024dd959b55bdf02637e6b8a4eab89658bab4b1b8a41c862ab87ab50db131bb"
+  },
+  {
+    "file": "src/click/decorators.py",
+    "line": 237,
+    "rule": "B101",
+    "context_sha256": "fc740e8ad1e9867890368214bb0f5cd6cea549a7012a6b000f78cfdac3e11346"
+  },
+  {
+    "file": "src/click/parser.py",
+    "line": 197,
+    "rule": "B101",
+    "context_sha256": "dfa1ea9593aa7cda495c9881aeabe20f0b2c8875e4ee48795115fb9bd71b54e1"
+  },
+  {
+    "file": "src/click/shell_completion.py",
+    "line": 336,
+    "rule": "B404",
+    "context_sha256": "2c7c92d1c4855b071e2d64ffce656eb7b28a6c7c0b2ad0de040a7cdb38078806"
+  },
+  {
+    "file": "src/click/shell_completion.py",
+    "line": 343,
+    "rule": "B603",
+    "context_sha256": "496593697031db3de02e95a64ef0acc40511f9d2c6bc94a1f5af6e06df75bf93"
+  },
+  {
+    "file": "src/click/testing.py",
+    "line": 106,
+    "rule": "B101",
+    "context_sha256": "9a4bf16d26c419e8b5624d0cbb84be19038a87a8f260babcf70f39994b533d0a"
+  },
+  {
+    "file": "src/click/testing.py",
+    "line": 571,
+    "rule": "B110",
+    "context_sha256": "8afa8b2a2147b7f5ac88f8045b6d7763b16734a8a60264a5ba1751af82b47f87"
+  },
+  {
+    "file": "src/click/testing.py",
+    "line": 581,
+    "rule": "B110",
+    "context_sha256": "002db6a8a108d801bf229a05d21ff46bbda1e1ee1cb7379614616bdb9a6e177f"
+  },
+  {
+    "file": "src/click/utils.py",
+    "line": 43,
+    "rule": "B110",
+    "context_sha256": "345a35d8465fa38f4bfb2e6cbafdf9cabf2e1a6ab9f25ba310e94951dbdb3098"
+  }
+]
